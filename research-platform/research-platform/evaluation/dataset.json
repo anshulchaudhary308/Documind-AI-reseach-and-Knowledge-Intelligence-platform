@@ -1,0 +1,7 @@
+[
+  {
+    "question": "Replace with a question answerable from your indexed documents",
+    "answer_contains": "a phrase that appears in the relevant passage",
+    "ground_truth": "The reference answer written by you"
+  }
+]
